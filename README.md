@@ -222,7 +222,7 @@ C:\inetpub\wwwroot\index.html
 Example page:
 
 ```
-Welcome to Nayan Ghate's Puppet Self-Healing Website
+Welcome to Nishant Puppet Self-Healing Website
 ```
 
 ### Service Managed
