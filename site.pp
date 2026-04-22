@@ -43,7 +43,7 @@ node default {
     content => "This machine is running ${facts['os']['name']} ${facts['os']['release']['full']} and has ${facts['memory']['system']['total']} of RAM.",
   }
 
-  # Boss Level: Self-Healing Website
+  # Boss Level
   iis_feature { 'Web-Server':
     ensure => present,
   }
